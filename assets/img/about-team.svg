@@ -1,0 +1,24 @@
+<svg width="980" height="720" viewBox="0 0 980 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="980" height="720" rx="28" fill="#EEF2F6"/>
+  <rect x="48" y="48" width="884" height="624" rx="24" fill="#F9FBFD" stroke="#D4DDE6" stroke-width="2"/>
+
+  <!-- Two specialist silhouettes in soft architectural cards -->
+  <rect x="116" y="108" width="356" height="378" rx="22" fill="#FFFFFF" stroke="#CCD7E2" stroke-width="1.5"/>
+  <circle cx="294" cy="252" r="98" fill="#E7EEF4"/>
+  <circle cx="294" cy="220" r="46" fill="#3D5A73"/>
+  <path d="M214 346C214 307.34 245.34 276 284 276H304C342.66 276 374 307.34 374 346V406H214V346Z" fill="#5D7C97"/>
+  <rect x="210" y="432" width="168" height="14" rx="7" fill="#B8C7D6"/>
+
+  <rect x="508" y="108" width="356" height="378" rx="22" fill="#FFFFFF" stroke="#CCD7E2" stroke-width="1.5"/>
+  <circle cx="686" cy="252" r="98" fill="#E7EEF4"/>
+  <circle cx="686" cy="220" r="46" fill="#3D5A73"/>
+  <path d="M606 346C606 307.34 637.34 276 676 276H696C734.66 276 766 307.34 766 346V406H606V346Z" fill="#5D7C97"/>
+  <rect x="602" y="432" width="168" height="14" rx="7" fill="#B8C7D6"/>
+
+  <!-- Shared collaboration foundation bar -->
+  <rect x="116" y="522" width="748" height="98" rx="20" fill="#E7EEF4" stroke="#C2D2E0" stroke-width="1.5"/>
+  <rect x="156" y="554" width="336" height="16" rx="8" fill="#2F485E"/>
+  <rect x="156" y="582" width="468" height="12" rx="6" fill="#6F8CA5"/>
+  <circle cx="808" cy="571" r="22" fill="#FFFFFF" stroke="#3D5A73" stroke-width="3"/>
+  <circle cx="808" cy="571" r="8" fill="#3D5A73"/>
+</svg>

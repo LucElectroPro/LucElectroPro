@@ -1,0 +1,91 @@
+<svg width="1280" height="860" viewBox="0 0 1280 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="860" rx="32" fill="#EEF2F6"/>
+  <rect x="44" y="44" width="1192" height="772" rx="26" fill="url(#heroBg)" stroke="#D4DDE6" stroke-width="2"/>
+
+  <!-- Subtle architectural grid lines -->
+  <path d="M120 180H1160M120 430H1160M120 680H1160" stroke="#DCE4EC" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <path d="M640 100V760" stroke="#DCE4EC" stroke-width="1.5" stroke-dasharray="8 8"/>
+
+  <!-- Left panel: Electrical distribution board schematic -->
+  <rect x="116" y="132" width="468" height="596" rx="24" fill="#FFFFFF" stroke="#C9D5E1" stroke-width="2"/>
+  <rect x="152" y="168" width="172" height="18" rx="9" fill="#3D5A73"/>
+  <rect x="152" y="200" width="248" height="12" rx="6" fill="#B8C7D6"/>
+
+  <!-- Circuit breaker modules -->
+  <rect x="152" y="248" width="396" height="132" rx="18" fill="#F4F7FA" stroke="#D7E0E9" stroke-width="1.5"/>
+  <rect x="176" y="276" width="54" height="76" rx="10" fill="#FFFFFF" stroke="#BCCAD8" stroke-width="1.5"/>
+  <rect x="193" y="294" width="20" height="32" rx="5" fill="#3D5A73"/>
+  <rect x="246" y="276" width="54" height="76" rx="10" fill="#FFFFFF" stroke="#BCCAD8" stroke-width="1.5"/>
+  <rect x="263" y="294" width="20" height="32" rx="5" fill="#3D5A73"/>
+  <rect x="316" y="276" width="54" height="76" rx="10" fill="#FFFFFF" stroke="#BCCAD8" stroke-width="1.5"/>
+  <rect x="333" y="302" width="20" height="32" rx="5" fill="#6F8CA5"/>
+  <rect x="386" y="276" width="54" height="76" rx="10" fill="#FFFFFF" stroke="#BCCAD8" stroke-width="1.5"/>
+  <rect x="403" y="294" width="20" height="32" rx="5" fill="#3D5A73"/>
+  <rect x="456" y="276" width="68" height="76" rx="10" fill="#E7EEF4" stroke="#B6C8D8" stroke-width="1.5"/>
+  <circle cx="490" cy="314" r="14" fill="#3D5A73"/>
+
+  <!-- Wiring bus & status rows -->
+  <path d="M203 380V428H490V380" stroke="#8CA4B9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="346" cy="428" r="8" fill="#3D5A73"/>
+
+  <rect x="152" y="468" width="188" height="220" rx="18" fill="#F4F7FA" stroke="#D7E0E9" stroke-width="1.5"/>
+  <circle cx="246" cy="548" r="40" fill="#E7EEF4" stroke="#B7C9D9" stroke-width="2"/>
+  <path d="M250 526L234 551H247L242 570L258 545H245L250 526Z" fill="#3D5A73"/>
+  <rect x="188" y="612" width="116" height="14" rx="7" fill="#4E6B84"/>
+  <rect x="206" y="638" width="80" height="10" rx="5" fill="#BAC8D6"/>
+
+  <rect x="360" y="468" width="188" height="220" rx="18" fill="#F4F7FA" stroke="#D7E0E9" stroke-width="1.5"/>
+  <rect x="390" y="502" width="128" height="14" rx="7" fill="#3D5A73"/>
+  <rect x="390" y="534" width="96" height="12" rx="6" fill="#BAC8D6"/>
+  <rect x="390" y="576" width="128" height="22" rx="11" fill="#E7EEF4"/>
+  <rect x="390" y="576" width="88" height="22" rx="11" fill="#5D7C97"/>
+  <rect x="390" y="618" width="128" height="22" rx="11" fill="#E7EEF4"/>
+  <rect x="390" y="618" width="106" height="22" rx="11" fill="#3D5A73"/>
+
+  <!-- Connection bridge between electrical & smart home -->
+  <path d="M584 430H696" stroke="#3D5A73" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="640" cy="430" r="18" fill="#FFFFFF" stroke="#3D5A73" stroke-width="3"/>
+  <circle cx="640" cy="430" r="6" fill="#3D5A73"/>
+
+  <!-- Right panel: Smart Home Loxone control scenes -->
+  <rect x="696" y="132" width="468" height="596" rx="24" fill="#FFFFFF" stroke="#C9D5E1" stroke-width="2"/>
+  <rect x="732" y="168" width="196" height="18" rx="9" fill="#3D5A73"/>
+  <rect x="732" y="200" width="268" height="12" rx="6" fill="#B8C7D6"/>
+  <circle cx="1102" cy="186" r="18" fill="#E7EEF4" stroke="#B6C8D8" stroke-width="2"/>
+  <circle cx="1102" cy="186" r="7" fill="#3D5A73"/>
+
+  <!-- Scene control card 1: Lighting -->
+  <rect x="732" y="248" width="396" height="132" rx="18" fill="#F4F7FA" stroke="#D7E0E9" stroke-width="1.5"/>
+  <circle cx="792" cy="314" r="30" fill="#E7EEF4"/>
+  <circle cx="792" cy="314" r="14" fill="#3D5A73"/>
+  <rect x="844" y="286" width="140" height="14" rx="7" fill="#3D5A73"/>
+  <rect x="844" y="314" width="252" height="18" rx="9" fill="#DCE5EE"/>
+  <rect x="844" y="314" width="184" height="18" rx="9" fill="#5D7C97"/>
+  <circle cx="1028" cy="323" r="12" fill="#FFFFFF" stroke="#3D5A73" stroke-width="3"/>
+
+  <!-- Scene control cards 2 & 3: Climate + Shading -->
+  <rect x="732" y="408" width="188" height="146" rx="18" fill="#F4F7FA" stroke="#D7E0E9" stroke-width="1.5"/>
+  <rect x="758" y="434" width="94" height="12" rx="6" fill="#4E6B84"/>
+  <circle cx="826" cy="496" r="32" fill="#FFFFFF" stroke="#3D5A73" stroke-width="5"/>
+  <circle cx="826" cy="496" r="10" fill="#E7EEF4"/>
+
+  <rect x="940" y="408" width="188" height="146" rx="18" fill="#F4F7FA" stroke="#D7E0E9" stroke-width="1.5"/>
+  <rect x="966" y="434" width="96" height="12" rx="6" fill="#4E6B84"/>
+  <rect x="966" y="466" width="136" height="12" rx="6" fill="#3D5A73"/>
+  <rect x="966" y="488" width="136" height="12" rx="6" fill="#6F8CA5"/>
+  <rect x="966" y="510" width="136" height="12" rx="6" fill="#B5C6D6"/>
+
+  <!-- Bottom status bar -->
+  <rect x="732" y="582" width="396" height="106" rx="18" fill="#E7EEF4" stroke="#C2D2E0" stroke-width="1.5"/>
+  <rect x="762" y="612" width="160" height="14" rx="7" fill="#2F485E"/>
+  <rect x="762" y="640" width="236" height="12" rx="6" fill="#6F8CA5"/>
+  <rect x="1032" y="616" width="66" height="36" rx="18" fill="#3D5A73"/>
+  <circle cx="1078" cy="634" r="12" fill="#FFFFFF"/>
+
+  <defs>
+    <linearGradient id="heroBg" x1="60" y1="60" x2="1220" y2="800" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F9FBFD"/>
+      <stop offset="1" stop-color="#EDF2F7"/>
+    </linearGradient>
+  </defs>
+</svg>
