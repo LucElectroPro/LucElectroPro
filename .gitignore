@@ -1,0 +1,14 @@
+# Never commit environment files, credentials, or private keys to this public repo
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*secret*
+*credentials*
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

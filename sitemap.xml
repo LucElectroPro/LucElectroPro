@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml"
+>
+  <url>
+    <loc>https://lucelectropro.ro/</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/services.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/services.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/services.html" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/about.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/about.html" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/contact.html" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/en/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/services.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/services.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/services.html" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/about.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/about.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/about.html" />
+  </url>
+  <url>
+    <loc>https://lucelectropro.ro/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://lucelectropro.ro/contact.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lucelectropro.ro/en/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lucelectropro.ro/contact.html" />
+  </url>
+</urlset>
